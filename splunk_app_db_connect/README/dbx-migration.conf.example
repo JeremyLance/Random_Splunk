@@ -1,4 +1,0 @@
-[encryption]
-upgrade = PENDING
-downgrade = NONE
-onError = FAIL_FAST
